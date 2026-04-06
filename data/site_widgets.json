@@ -1,0 +1,4 @@
+[
+  { "id": "1", "school_id": "1", "title": "Giới thiệu", "widget_type": "text", "position": "sidebar", "is_active": true, "widget_order": 1, "content": { "text": "Chào mừng bạn đến với Cổng thông tin điện tử Trường THCS Nguyễn Trãi." } },
+  { "id": "2", "school_id": "1", "title": "Liên kết nhanh", "widget_type": "links", "position": "footer", "is_active": true, "widget_order": 1, "content": { "links": [{ "label": "Phòng GDĐT", "url": "#" }, { "label": "Sở GDĐT", "url": "#" }] } }
+]

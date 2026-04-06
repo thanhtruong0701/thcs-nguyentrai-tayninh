@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1",
+    "name": "Trường THCS Nguyễn Trãi",
+    "logo_url": "https://via.placeholder.com/200",
+    "description": "Trường Trung học cơ sở Nguyễn Trãi là một trong những trường giáo dục hàng đầu tại Tây Ninh",
+    "address": "Tây Ninh, Việt Nam",
+    "phone": "+84 (0) 123 456 789",
+    "email": "info@nguyentrai.edu.vn",
+    "website": "https://nguyentrai.edu.vn",
+    "theme_config": {
+      "primary_color": "#BAE6FD",
+      "secondary_color": "#1e293b"
+    }
+  }
+]
